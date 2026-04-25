@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+  background-color: var(--color-05);
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: color-mix(in srgb, var(--color-05) 94%, transparent);
+  border-bottom: 1px solid var(--color-02);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-logo {
+  font-family: 'Archivo Black', sans-serif;
+  font-size: 1.15rem;
+  color: var(--color);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.nav-logo__text {
+  background: linear-gradient(45deg, var(--color), var(--color-02));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--color);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+  opacity: 0.65;
+}
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-btn,
+.nav-btn:focus,
+.nav-btn:hover {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 9px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.15s;
+  white-space: nowrap;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.nav-btn--solid {
+  background: var(--color);
+  color: var(--color-05);
+  border-color: var(--color);
+}
+
+.nav-btn--ghost {
+  background: transparent;
+  color: var(--color);
+  border-color: var(--color);
+}
+
+.nav-btn:hover {
+  opacity: 0.82;
+  transform: translateY(-1px);
+}
+
+.register-buttons,
+.web-pages,
+header,
+nav li,
+#log-in,
+#sign-up {
+  display: none;
+}

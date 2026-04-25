@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Planting Guide</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/reusable.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/plant-info.css">
+</head>
+
+<body class="background-image">
+
+  <nav class="navbar" id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo__text">Green Community</span>
+      </a>
+
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html?category=Herbs">I-Tanim</a>
+          <a href="index.html?category=Fruits">Here-Ramin</a>
+        </div>
+
+        <div class="nav-auth">
+          <button class="nav-btn nav-btn--ghost" id="log-in">Login</button>
+          <button class="nav-btn nav-btn--solid" id="sign-up">Register</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+    <div class="content">
+        <div class="info-card">
+
+            <a class="animated-button btn-left" href="index.html">
+                ← Back to Plant List
+            </a>
+
+            <div class="text-section">
+                <h2><span id="name-header">(Name)</span> Information</h2>
+
+                <p><strong>Scientific Name:</strong><br><span id="scientific_name">Text</span></p>
+                <p><strong>Type:</strong><br><span id="type">Text</span></p>
+                <p><strong>Lifespan:</strong><br><span id="lifespan">Text</span></p>
+                <p><strong>Category:</strong><br><span id="category">Text</span></p>
+                <p><strong>Origin:</strong><br><span id="origin">Text</span></p>
+                <p><strong>Habitat:</strong><br><span id="habitat">Text</span></p>
+                <p><strong>Sunlight:</strong><br><span id="sunlight">Text</span></p>
+                <p><strong>Water:</strong><br><span id="water">Text</span></p>
+                <p><strong>Soil:</strong><br><span id="soil">Text</span></p>
+                <p><strong>Size:</strong><br><span id="size">Text</span></p>
+                <p><strong>Blossom:</strong><br><span id="blossom">Text</span></p>
+                <p><strong>Uses:</strong><br><span id="uses">Text</span></p>
+                <p><strong>Notes:</strong><br><span id="notes">Text</span></p>
+                <hr>
+
+                <div class="guide">
+                    <h2>STEP BY STEP GUIDE:</h2>
+                    <p><strong>Needs:</strong><br><span id="needs">Text</span></p>
+                    <p><strong>What to do (Preparation):</strong><br><div id="preparation">Text</div></p>
+                    <p><strong>How to (Step by Step):</strong><br><div id="step-by-step">Text</div></p>
+                    <p><strong>Where:</strong><br><span id="where">Text</span></p>
+                    <p><strong>When:</strong><br><span id="when">Text</span></p>
+                </div>
+            </div>
+
+            <div class="video-section">
+                <div class="media-placeholder" id="mediaPlaceholder">
+                    <img src="your-photo.jpg" alt="Plant Photo">
+                </div>
+
+                <div class="media-buttons">
+                    <button class="animated-button btn-photo" id="photoBtn">⛶ View Photo</button>
+                    <button class="animated-button btn-video" id="videoBtn">▶ Show Video</button>
+                </div>
+
+                <div class="fruit-name" id="name">Name</div>
+            </div>
+
+        </div>
+    </div>
+
+    <script type="module" src="../javascript/plant-info.js"></script>
+</body>
+
+</html>
